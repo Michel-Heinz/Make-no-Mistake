@@ -1,0 +1,5 @@
+{
+  "name": "make-no-mistake",
+  "owner": { "name": "Michel Heinz" },
+  "plugins": [{ "name": "make-no-mistake", "source": "./" }]
+}

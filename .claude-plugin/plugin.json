@@ -1,0 +1,5 @@
+{
+  "name": "make-no-mistake",
+  "version": "0.1.0",
+  "description": "Appends \"make no mistake\" to every prompt you send."
+}
