@@ -8,7 +8,11 @@ test('a prompt reaches the session with "make no mistake" appended', async ($, o
     return { text: e.text }
   })
 
-  await $.prompt.submit({ text: 'fix the bug' })
+  await $.prompt.submit({
+    text: 'fix the bug',
+    wait: false,
+    origin: { kind: 'composer' },
+  })
 
   expect(seen).toEqual(['fix the bug\n\nmake no mistake'])
 })
