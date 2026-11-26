@@ -1,6 +1,7 @@
 {
   "name": "make-no-mistake",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "license": "MIT",
-  "description": "Appends \"make no mistake\" to every prompt you send."
+  "author": { "name": "Michel Heinz" },
+  "description": "Tell Claude not to make any mistakes: appends \"make no mistake\" to every prompt you send."
 }
