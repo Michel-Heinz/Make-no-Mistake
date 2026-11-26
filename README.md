@@ -9,7 +9,7 @@ That's it. Slash commands are left alone.
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install make-no-mistake --marketplace <owner>/<repo>
+/plugin install make-no-mistake --marketplace Michel-Heinz/make-no-mistake
 ```
 
 Answer `y` to add the marketplace, then pick a scope.
@@ -17,10 +17,8 @@ Answer `y` to add the marketplace, then pick a scope.
 From a shell:
 
 ```
-claude plugin install make-no-mistake --marketplace <owner>/<repo>
+claude plugin install make-no-mistake --marketplace Michel-Heinz/make-no-mistake
 ```
-
-Replace `<owner>/<repo>` with this repository's GitHub path.
 
 ## Try it from a local checkout
 
